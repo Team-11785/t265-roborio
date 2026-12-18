@@ -1,0 +1,10 @@
+# Downloaded or generated; rebuild with the steps in README.md
+librealsense-2.53.1/
+.venv/
+__pycache__/
+roborio/src/
+roborio/deps/
+roborio/install/
+roborio/wpilib/
+roborio/stage/
+roborio/t265-nt-bridge/build/
